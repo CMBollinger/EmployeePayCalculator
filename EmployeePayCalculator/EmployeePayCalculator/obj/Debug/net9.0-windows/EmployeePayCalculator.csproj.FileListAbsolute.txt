@@ -1,0 +1,16 @@
+C:\Users\cmbollinger1s\Desktop\C#\Work\EmployeePayCalculator\EmployeePayCalculator\bin\Debug\net9.0-windows\EmployeePayCalculator.exe
+C:\Users\cmbollinger1s\Desktop\C#\Work\EmployeePayCalculator\EmployeePayCalculator\bin\Debug\net9.0-windows\EmployeePayCalculator.deps.json
+C:\Users\cmbollinger1s\Desktop\C#\Work\EmployeePayCalculator\EmployeePayCalculator\bin\Debug\net9.0-windows\EmployeePayCalculator.runtimeconfig.json
+C:\Users\cmbollinger1s\Desktop\C#\Work\EmployeePayCalculator\EmployeePayCalculator\bin\Debug\net9.0-windows\EmployeePayCalculator.dll
+C:\Users\cmbollinger1s\Desktop\C#\Work\EmployeePayCalculator\EmployeePayCalculator\bin\Debug\net9.0-windows\EmployeePayCalculator.pdb
+C:\Users\cmbollinger1s\Desktop\C#\Work\EmployeePayCalculator\EmployeePayCalculator\obj\Debug\net9.0-windows\EmployeePayCalculator.csproj.GenerateResource.cache
+C:\Users\cmbollinger1s\Desktop\C#\Work\EmployeePayCalculator\EmployeePayCalculator\obj\Debug\net9.0-windows\EmployeePayCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cmbollinger1s\Desktop\C#\Work\EmployeePayCalculator\EmployeePayCalculator\obj\Debug\net9.0-windows\EmployeePayCalculator.AssemblyInfoInputs.cache
+C:\Users\cmbollinger1s\Desktop\C#\Work\EmployeePayCalculator\EmployeePayCalculator\obj\Debug\net9.0-windows\EmployeePayCalculator.AssemblyInfo.cs
+C:\Users\cmbollinger1s\Desktop\C#\Work\EmployeePayCalculator\EmployeePayCalculator\obj\Debug\net9.0-windows\EmployeePayCalculator.csproj.CoreCompileInputs.cache
+C:\Users\cmbollinger1s\Desktop\C#\Work\EmployeePayCalculator\EmployeePayCalculator\obj\Debug\net9.0-windows\EmployeePayCalculator.dll
+C:\Users\cmbollinger1s\Desktop\C#\Work\EmployeePayCalculator\EmployeePayCalculator\obj\Debug\net9.0-windows\refint\EmployeePayCalculator.dll
+C:\Users\cmbollinger1s\Desktop\C#\Work\EmployeePayCalculator\EmployeePayCalculator\obj\Debug\net9.0-windows\EmployeePayCalculator.pdb
+C:\Users\cmbollinger1s\Desktop\C#\Work\EmployeePayCalculator\EmployeePayCalculator\obj\Debug\net9.0-windows\EmployeePayCalculator.genruntimeconfig.cache
+C:\Users\cmbollinger1s\Desktop\C#\Work\EmployeePayCalculator\EmployeePayCalculator\obj\Debug\net9.0-windows\ref\EmployeePayCalculator.dll
+C:\Users\cmbollinger1s\Desktop\C#\Work\EmployeePayCalculator\EmployeePayCalculator\obj\Debug\net9.0-windows\EmployeePayCalculator.frmEmployeePayCalculator.resources
